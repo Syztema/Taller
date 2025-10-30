@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio Personal</title>
+
+    <style>
+        /* ====== CSS GENERAL ====== */
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f6fa;
+            color: #2f3640;
+        }
+
+        header {
+            background-color: #273c75;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.2em;
+        }
+
+        header p {
+            font-style: italic;
+        }
+
+        nav {
+            background-color: #192a56;
+            text-align: center;
+            padding: 10px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 20px auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            padding: 20px;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        section h2 {
+            border-bottom: 2px solid #718093;
+            padding-bottom: 5px;
+        }
+
+        /* Perfil */
+        .perfil {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .perfil img {
+            width: 150px;
+            border-radius: 50%;
+            border: 3px solid #273c75;
+        }
+
+        /* Lista */
+        ul {
+            list-style-type: square;
+            padding-left: 20px;
+        }
+
+        /* Tabla */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid #dcdde1;
+        }
+
+        th {
+            background-color: #718093;
+            color: white;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+
+        /* Formulario */
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            background-color: #f1f2f6;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        input, textarea, select {
+            padding: 8px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 1em;
+        }
+
+        button {
+            background-color: #44bd32;
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #4cd137;
+        }
+
+        footer {
+            background-color: #273c75;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 0.9em;
+        }
+
+        /* Modelo de caja */
+        .box-demo {
+            background-color: #9c88ff;
+            color: white;
+            padding: 20px;
+            margin: 10px 0;
+            border: 3px solid #8c7ae6;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        /* Flexbox */
+        .galeria {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .galeria img {
+            width: 30%;
+            border-radius: 8px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>👩‍💻 Mi Portafolio Personal</h1>
+        <p>Aprendiendo HTML y CSS desde cero 🚀</p>
+    </header>
+
+    <nav>
+        <a href="#perfil">Perfil</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <main>
+        <section id="perfil">
+            <h2>Sobre mí</h2>
+            <div class="perfil">
+                <img src="https://via.placeholder.com/150" alt="Foto de perfil">
+                <div>
+                    <p>Hola, soy <strong>Tu Nombre</strong>, estudiante de desarrollo web apasionado por la tecnología y el diseño.</p>
+                    <p>Me encanta crear sitios web y aprender nuevas herramientas cada día.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="habilidades">
+            <h2>Habilidades</h2>
+            <ul>
+                <li>HTML 🧱</li>
+                <li>CSS 🎨</li>
+                <li>JavaScript ⚡</li>
+                <li>Trabajo en equipo 🤝</li>
+            </ul>
+        </section>
+
+        <section id="proyectos">
+            <h2>Proyectos recientes</h2>
+            <div class="galeria">
+                <img src="https://via.placeholder.com/250x150" alt="Proyecto 1">
+                <img src="https://via.placeholder.com/250x150" alt="Proyecto 2">
+                <img src="https://via.placeholder.com/250x150" alt="Proyecto 3">
+            </div>
+
+            <div class="box-demo">
+                Ejemplo del modelo de caja (Box Model)
+            </div>
+
+            <h3>Tabla de proyectos</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Tecnología</th>
+                        <th>Año</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Mi primera web</td>
+                        <td>HTML + CSS</td>
+                        <td>2025</td>
+                    </tr>
+                    <tr>
+                        <td>App de tareas</td>
+                        <td>Vue.js</td>
+                        <td>2025</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <form>
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" placeholder="Tu nombre">
+                
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" placeholder="tu@correo.com">
+                
+                <label for="asunto">Motivo de contacto:</label>
+                <select id="asunto">
+                    <option>Consulta</option>
+                    <option>Colaboración</option>
+                    <option>Otro</option>
+                </select>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..."></textarea>
+                
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        © 2025 Mi Portafolio | Creado con 💙 usando HTML y CSS
+    </footer>
+
+</body>
+</html>
